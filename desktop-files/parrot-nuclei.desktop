@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=nuclei
+Comment=Fast template-based vulnerability scanner
+Encoding=UTF-8
+Exec=parrot-exec "nuclei -h"
+Icon=parrot_nuclei
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=03-webapp-analysis;03-05-web-vulnerability-scanners;
+X-Parrot-Package=nuclei

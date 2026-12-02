@@ -1,8 +1,9 @@
-parrot-menu (3:7.5.0) echo; urgency=medium
+parrot-menu (3:7.4.5) echo; urgency=medium
 
-  * Drop unneeded launchers.
+  * Add nuclei desktop launcher in the web vulnerability scanners
+    category
 
- -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Wed, 11 Nov 2026 17:07:45 +0100
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Wed, 02 Dec 2026 09:23:54 +0100
 
 parrot-menu (3:7.4.4) echo; urgency=medium
 
