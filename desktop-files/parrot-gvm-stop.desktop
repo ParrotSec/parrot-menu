@@ -1,8 +1,7 @@
 [Desktop Entry]
-Name=Stop GVM Service
-Comment=Stop Greenbone Vulnerability Manager (OpenVas)
-Encoding=UTF-8
-Exec=parrot-exec --sudo "gvm-stop"
+Name=Stop GVM Services
+Comment=Stop the Greenbone Vulnerability Manager services
+Exec=parrot-exec --sudo gvm-stop
 Icon=parrot_OpenVas
 StartupNotify=false
 Terminal=true

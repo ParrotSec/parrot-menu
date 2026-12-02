@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=GVM Web Interface
+Comment=Open the local Greenbone Security Assistant
+Exec=xdg-open https://127.0.0.1:9392
+Icon=parrot_OpenVas
+StartupNotify=false
+Terminal=false
+Type=Application
+Categories=serv-11-openvas-service;02-06-openvas;
+X-Parrot-Package=greenbone-security-assistant

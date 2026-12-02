@@ -1,11 +1,10 @@
 [Desktop Entry]
-Name=GVM Update Database
-Comment=Update signatures for Greenbone Vulnerability Manager (OpenVas)
-Encoding=UTF-8
-Exec=parrot-exec --sudo "gvm-feed-update"
+Name=Update GVM Feeds
+Comment=Synchronize all Greenbone Vulnerability Manager feeds
+Exec=parrot-exec --sudo greenbone-feed-sync --type all
 Icon=parrot_OpenVas
 StartupNotify=false
 Terminal=true
 Type=Application
 Categories=serv-11-openvas-service;02-06-openvas;
-X-Parrot-Package=gvm
+X-Parrot-Package=greenbone-feed-sync

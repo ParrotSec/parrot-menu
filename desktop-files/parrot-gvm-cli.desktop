@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=GVM CLI
+Comment=Show help for the Greenbone Vulnerability Manager client
+Exec=parrot-exec gvm-cli --help
+Icon=parrot_OpenVas
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=02-06-openvas;
+X-Parrot-Package=gvm-tools

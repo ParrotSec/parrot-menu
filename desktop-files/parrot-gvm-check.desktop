@@ -1,8 +1,7 @@
 [Desktop Entry]
 Name=GVM Check Setup
-Comment=Verify installation of Greenbone Vulnerability Manager (OpenVas)
-Encoding=UTF-8
-Exec=parrot-exec --sudo "gvm-check-setup"
+Comment=Verify the Greenbone Vulnerability Manager setup
+Exec=parrot-exec --sudo gvm-check-setup
 Icon=parrot_OpenVas
 StartupNotify=false
 Terminal=true
