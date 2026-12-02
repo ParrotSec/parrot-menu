@@ -1,3 +1,16 @@
+parrot-menu (3:7.5.1) echo; urgency=medium
+
+  * fix: update greenbone launchers
+  * Include the Nuclei launcher from 7.4.5.
+
+ -- Dario "danterolle" Camonita <danterolle@parrotsec.org>  Wed, 02 Dec 2026 11:48:03 +0200
+
+parrot-menu (3:7.5.0) echo; urgency=medium
+
+  * Drop unneeded launchers.
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Wed, 11 Nov 2026 17:07:45 +0100
+
 parrot-menu (3:7.4.5) echo; urgency=medium
 
   * Add nuclei desktop launcher in the web vulnerability scanners
